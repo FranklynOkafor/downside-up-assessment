@@ -4,7 +4,7 @@
  * Description: An asssessment plugin that can be used for tests, quizzes and other assesments 
  * Version: 1.0
  * Author: Franklyn Okafor
- * Author URI: #
+ * Author URI: https://franklynokafor.github.io/New-Portfolio/
  * License: GPL2
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain: downside-up-assessment
